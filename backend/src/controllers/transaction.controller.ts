@@ -19,6 +19,10 @@ export async function createTransaction(req: AuthRequest, res: Response) {
 export async function getTransactions(req: AuthRequest, res: Response) {
   try {
     const { type, from, to, category } = req.query;
+    const page = parseInt(req.query.page as string) || 1;
+    const limit = parseInt(req.query.limit as string) || 10;
+    const skip = (page - 1) * limit;
+
     const filters: any = { userId: req.userId };
 
     if (type) filters.type = type;
@@ -29,12 +33,23 @@ export async function getTransactions(req: AuthRequest, res: Response) {
       if (to) filters.date.$lte = new Date(to as string);
     }
 
-    const transactions = await Transaction.find(filters).sort({ date: -1 });
-    return res.json({ transactions });
+    const [transactions, total] = await Promise.all([
+      Transaction.find(filters).sort({ date: -1 }).skip(skip).limit(limit),
+      Transaction.countDocuments(filters),
+    ]);
+
+    return res.json({
+      success: true,
+      page,
+      pages: Math.ceil(total / limit),
+      total,
+      data: transactions,
+    });
   } catch (err) {
     return res.status(500).json({ message: "Error al obtener transacciones" });
   }
 }
+
 
 export async function updateTransaction(req: AuthRequest, res: Response) {
   try {

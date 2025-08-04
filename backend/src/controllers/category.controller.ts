@@ -15,10 +15,34 @@ export async function createCategory(req: AuthRequest, res: Response) {
   }
 }
 
-export async function getCategories(req: AuthRequest, res: Response) {
+/* export async function getCategories(req: AuthRequest, res: Response) {
   try {
     const categories = await Category.find({ userId: req.userId }).sort({ name: 1 });
     return res.json({ categories });
+  } catch (err) {
+    return res.status(500).json({ message: "Error al obtener categorías" });
+  }
+} */
+export async function getCategories(req: AuthRequest, res: Response) {
+  try {
+    const page = parseInt(req.query.page as string) || 1;
+    const limit = parseInt(req.query.limit as string) || 10;
+    const skip = (page - 1) * limit;
+
+    const filters = { userId: req.userId };
+
+    const [categories, total] = await Promise.all([
+      Category.find(filters).sort({ createdAt: -1 }).skip(skip).limit(limit),
+      Category.countDocuments(filters)
+    ]);
+
+    return res.json({
+      success: true,
+      page,
+      pages: Math.ceil(total / limit),
+      total,
+      data: categories
+    });
   } catch (err) {
     return res.status(500).json({ message: "Error al obtener categorías" });
   }
