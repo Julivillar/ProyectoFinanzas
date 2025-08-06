@@ -1,4 +1,4 @@
-import { useState } from "react";
+/* import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import api from "../api/axios";
 
@@ -21,7 +21,7 @@ export default function Login() {
 
       const token = res.data.token;
       localStorage.setItem("token", token);
-      navigate("/dashboard");
+      navigate("/");
     } catch (err: unknown) {
       setError("Credenciales inválidas");
       console.error(err);
@@ -61,6 +61,71 @@ export default function Login() {
           <button
             type="submit"
             className="w-full bg-[#FF6B35] text-white py-2 rounded hover:bg-opacity-90"
+          >
+            Iniciar sesión
+          </button>
+        </form>
+      </div>
+    </div>
+  );
+}
+ */
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import api from "../api/axios";
+
+export default function Login() {
+  const navigate = useNavigate();
+
+  const [email, setEmail] = useState("julian@example.com");
+  const [password, setPassword] = useState("Password123!");
+  const [error, setError] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError("");
+
+    try {
+      const res = await api.post("/auth/login", { email, password });
+      const token = res.data.token;
+      localStorage.setItem("token", token);
+      navigate("/");
+    } catch (err: unknown) {
+      setError("Credenciales inválidas");
+      console.error(err);
+    }
+  };
+
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-slate-50 px-4">
+      <div className="w-full max-w-md bg-white p-8 rounded-lg shadow-lg">
+        <h1 className="text-3xl font-bold text-[#0d141c] mb-6 tracking-tight">Iniciar sesión</h1>
+
+        <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+          <input
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="Correo electrónico"
+            className="border border-[#cedbe8] rounded-lg bg-slate-50 h-14 px-4 text-[#0d141c] placeholder:text-[#49739c] text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B35]"
+            required
+          />
+
+          <input
+            type="password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            placeholder="Contraseña"
+            className="border border-[#cedbe8] rounded-lg bg-slate-50 h-14 px-4 text-[#0d141c] placeholder:text-[#49739c] text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B35]"
+            required
+          />
+
+          {error && <p className="text-red-500 text-sm">{error}</p>}
+
+          <button
+            type="submit"
+                        className="bg-[#49739c] text-white py-2 rounded hover:bg-[#3c5e77] transition-colors"
+
           >
             Iniciar sesión
           </button>

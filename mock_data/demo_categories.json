@@ -1,0 +1,1136 @@
+[
+  {
+    "_id": {
+      "$oid": "8b89c0587b574749b7282257"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "b23578b76ab04970aa93bc32"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "fed595776a384abdb022c782"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "7ff30036102a455d946c6669"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "37984203957548468991ecc6"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "9cd0c7e3a0234c1bb258f767"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "c5ce37a2be6f45cfa5bb8376"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "4c1113a57ca84e87b1428ee3"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "3b17613935bc4f5dbcf798d7"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "688fce875ed22c0c9d12420e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "9bc1a8d2e8154389b230d75d"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "344dbfcfc010479c8e1ed136"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "1e126fa13fe141d0852b12ec"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "b17878a50b3741b08c6690c5"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "af3241c44aa44bcfbc7a8686"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "f7752e65c3db47f299fe165d"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "2ffecdc9816946d38771b365"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "4f6575c89181430390e4d759"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "4278b436b6af430fb5ac7c36"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "6890ec72702a446b65b3de92"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "3ff362dab2154b16aa8fe980"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "0d896306a5534c63ad99f3b1"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "11c2a387461949f091ff9466"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "bb313417c69d45c5831b8a70"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "eb8ed1777e164f15b5c7780d"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "4b79349b79b1470d900300f0"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "7b5fcd721b2a4d9ba7a83ea4"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "241d9c805894435a97250e76"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "1cd6e55428de43b8b1db598b"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "6890ec80702a446b65b3de95"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "e1918ba3c16e47cdb9fef1ba"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "1811b6e259e344008e680c76"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "54b29b03262e49e5b8c3716c"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "133ce11b4d24443fa97dd89e"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "44778a9867f54caaace5c544"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "315918c5dc664250a972b1db"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6a73a73896c442acbae240e9"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "8e434a53d16f42d3a76e5e26"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "c93a3cdc08f949cab9024453"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "6890ec8b702a446b65b3de98"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "ce6954d8ff75493589aab85e"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "002bffad8d664312b69ba55a"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "b6da5f8f001b4a07a58d84e6"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "b17221f205244b6689a0e79e"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "1868cdef09314d93a55ef786"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "f43287fb1d65486b9e0ccc6a"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "d6c6c30289a041cfae1c0e75"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "20c9db0d9bcc407eaa9e2fc1"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "30afc7d8dea14aa7bb2b92cb"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "6890ec95702a446b65b3de9b"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "0bf96851fd5e4aa79d744960"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6638c1195aba4d118412e24c"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "22f8c8ba03b74ba6b94680f7"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "eade82dc2ded461c8ec16174"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6c1de36b9cc845ab97695f46"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "bf6db1d878e242f2a1d33485"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "510e151659c949a08d5d740e"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "864f9221d4f5457580f0a28f"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "5f446e4515074f19b0106d76"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "6890ec9c702a446b65b3de9e"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "39be56490cb843bb8bbad9ad"
+    },
+    "name": "comida",
+    "type": "expense",
+    "color": "#FF6B35",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "aa0fe532db92422b9b97f184"
+    },
+    "name": "transporte",
+    "type": "expense",
+    "color": "#1E90FF",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "f4603a4ed6b0411eafca5d91"
+    },
+    "name": "ocio",
+    "type": "expense",
+    "color": "#9B59B6",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "40f1eeedeedc4019ac9e4be3"
+    },
+    "name": "suscripciones",
+    "type": "expense",
+    "color": "#34495E",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "77a67d10c92a499c9a66664f"
+    },
+    "name": "salud",
+    "type": "expense",
+    "color": "#27AE60",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "7c9629ce6db74e5a94a73c74"
+    },
+    "name": "compras",
+    "type": "expense",
+    "color": "#E67E22",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "39d943f157464a24ad989a93"
+    },
+    "name": "salario",
+    "type": "income",
+    "color": "#2ECC71",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "baaada748d4f482e9654d303"
+    },
+    "name": "freelance",
+    "type": "income",
+    "color": "#F1C40F",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "74bc9b1cbb344fc6ace0bc17"
+    },
+    "name": "intereses",
+    "type": "income",
+    "color": "#3498DB",
+    "userId": {
+      "$oid": "6890eca8702a446b65b3dea1"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T19:21:52.964024Z"
+    },
+    "__v": 0
+  }
+]

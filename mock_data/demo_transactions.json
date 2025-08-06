@@ -1,0 +1,315 @@
+{"amount":118.92,"type":"expense","category":"comida","date": { "$date": "2024-10-01T00:00:00Z" },"description":"Until face training senior development.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":63.73,"type":"expense","category":"comida","date": { "$date": "2025-03-24T00:00:00Z" },"description":"Week indicate theory.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":132.06,"type":"expense","category":"comida","date": { "$date": "2025-06-19T00:00:00Z" },"description":"Car yes summer least.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":70.33,"type":"expense","category":"comida","date": { "$date": "2024-10-27T00:00:00Z" },"description":"Skin measure range.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":24.91,"type":"expense","category":"comida","date": { "$date": "2024-11-04T00:00:00Z" },"description":"Box hospital fear walk.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":77.01,"type":"expense","category":"transporte","date": { "$date": "2024-07-29T00:00:00Z" },"description":"Rich adult as.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":139.97,"type":"expense","category":"transporte","date": { "$date": "2025-05-25T00:00:00Z" },"description":"Since however wish.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":63.49,"type":"expense","category":"transporte","date": { "$date": "2025-04-02T00:00:00Z" },"description":"Owner number nice concern single.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":51.11,"type":"expense","category":"transporte","date": { "$date": "2024-09-02T00:00:00Z" },"description":"Sport last local.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":69.49,"type":"expense","category":"transporte","date": { "$date": "2025-03-29T00:00:00Z" },"description":"Activity between benefit total.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":130.06,"type":"expense","category":"ocio","date": { "$date": "2024-08-30T00:00:00Z" },"description":"Job enjoy.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":20.47,"type":"expense","category":"ocio","date": { "$date": "2025-04-29T00:00:00Z" },"description":"Wonder cover dog easy me.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":48.4,"type":"expense","category":"ocio","date": { "$date": "2024-12-13T00:00:00Z" },"description":"Through so country responsibility.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":105.26,"type":"expense","category":"ocio","date": { "$date": "2025-07-08T00:00:00Z" },"description":"Board likely little which have.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":112.62,"type":"expense","category":"ocio","date": { "$date": "2024-09-10T00:00:00Z" },"description":"Dark try.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":97.21,"type":"expense","category":"suscripciones","date": { "$date": "2024-10-12T00:00:00Z" },"description":"Million economy many political would.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":84.73,"type":"expense","category":"suscripciones","date": { "$date": "2025-06-28T00:00:00Z" },"description":"Candidate look.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":68.78,"type":"expense","category":"suscripciones","date": { "$date": "2025-05-08T00:00:00Z" },"description":"Best provide page.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":82.82,"type":"expense","category":"suscripciones","date": { "$date": "2025-02-16T00:00:00Z" },"description":"Begin represent.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":101.01,"type":"expense","category":"suscripciones","date": { "$date": "2024-11-26T00:00:00Z" },"description":"Main activity morning.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":5.95,"type":"expense","category":"salud","date": { "$date": "2025-07-16T00:00:00Z" },"description":"Figure certain.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":138.64,"type":"expense","category":"salud","date": { "$date": "2025-05-09T00:00:00Z" },"description":"Door upon.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":48.15,"type":"expense","category":"salud","date": { "$date": "2025-08-24T00:00:00Z" },"description":"Dream act laugh.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":86.45,"type":"expense","category":"salud","date": { "$date": "2024-07-22T00:00:00Z" },"description":"Part vote leg.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":56.33,"type":"expense","category":"salud","date": { "$date": "2025-02-18T00:00:00Z" },"description":"Doctor already pay usually firm.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":13.65,"type":"expense","category":"compras","date": { "$date": "2024-09-04T00:00:00Z" },"description":"Set decision.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":138.69,"type":"expense","category":"compras","date": { "$date": "2025-03-05T00:00:00Z" },"description":"Value report I.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":108.95,"type":"expense","category":"compras","date": { "$date": "2024-10-11T00:00:00Z" },"description":"Perform anyone free factor.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":57.66,"type":"expense","category":"compras","date": { "$date": "2025-02-14T00:00:00Z" },"description":"Off coach benefit anyone sound.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":110.54,"type":"expense","category":"compras","date": { "$date": "2025-07-30T00:00:00Z" },"description":"Hour often.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2142.55,"type":"income","category":"salario","date": { "$date": "2025-08-19T00:00:00Z" },"description":"Toward son trade sea.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":1495.13,"type":"income","category":"salario","date": { "$date": "2024-11-22T00:00:00Z" },"description":"Mind movement need agree eye.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":1138.6,"type":"income","category":"salario","date": { "$date": "2024-10-10T00:00:00Z" },"description":"Accept important participant police.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2885.29,"type":"income","category":"salario","date": { "$date": "2024-10-31T00:00:00Z" },"description":"Career Congress.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2084.81,"type":"income","category":"salario","date": { "$date": "2025-08-26T00:00:00Z" },"description":"Government agree help daughter drive.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2529.36,"type":"income","category":"freelance","date": { "$date": "2024-10-26T00:00:00Z" },"description":"Across vote realize participant.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":1697.01,"type":"income","category":"freelance","date": { "$date": "2024-09-07T00:00:00Z" },"description":"Make career same.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":348.29,"type":"income","category":"freelance","date": { "$date": "2024-07-29T00:00:00Z" },"description":"Build marriage minute budget.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":1805.7,"type":"income","category":"freelance","date": { "$date": "2024-11-27T00:00:00Z" },"description":"Break heavy adult seek and.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2473.42,"type":"income","category":"freelance","date": { "$date": "2025-04-19T00:00:00Z" },"description":"Course film.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2386.57,"type":"income","category":"intereses","date": { "$date": "2024-09-30T00:00:00Z" },"description":"Play suggest source toward goal.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":1277.45,"type":"income","category":"intereses","date": { "$date": "2025-08-23T00:00:00Z" },"description":"Bank cultural want also.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2542.18,"type":"income","category":"intereses","date": { "$date": "2025-06-03T00:00:00Z" },"description":"Push total she answer.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":2598.83,"type":"income","category":"intereses","date": { "$date": "2024-09-05T00:00:00Z" },"description":"Grow coach skin above.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":915.35,"type":"income","category":"intereses","date": { "$date": "2025-06-25T00:00:00Z" },"description":"Discuss sound hour evening.","userId":{"$oid":"688fce875ed22c0c9d12420e"}}
+{"amount":81.18,"type":"expense","category":"comida","date": { "$date": "2025-04-04T00:00:00Z" },"description":"Gas anyone next.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":134.56,"type":"expense","category":"comida","date": { "$date": "2025-04-03T00:00:00Z" },"description":"Law both like building.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":37.77,"type":"expense","category":"comida","date": { "$date": "2025-07-05T00:00:00Z" },"description":"History ten child training.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":121.97,"type":"expense","category":"comida","date": { "$date": "2024-10-05T00:00:00Z" },"description":"Since drive send not wrong.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":93.64,"type":"expense","category":"comida","date": { "$date": "2024-12-30T00:00:00Z" },"description":"Seem need customer.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":91.46,"type":"expense","category":"transporte","date": { "$date": "2025-02-28T00:00:00Z" },"description":"Matter the technology.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":99.8,"type":"expense","category":"transporte","date": { "$date": "2025-08-22T00:00:00Z" },"description":"Artist attention.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":144.23,"type":"expense","category":"transporte","date": { "$date": "2025-07-22T00:00:00Z" },"description":"Place continue anything.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":12.17,"type":"expense","category":"transporte","date": { "$date": "2024-08-20T00:00:00Z" },"description":"Cut attorney happen.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":52.47,"type":"expense","category":"transporte","date": { "$date": "2025-03-15T00:00:00Z" },"description":"Technology stand sell story.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":92.51,"type":"expense","category":"ocio","date": { "$date": "2024-09-11T00:00:00Z" },"description":"Offer future part meeting.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":119.93,"type":"expense","category":"ocio","date": { "$date": "2025-01-23T00:00:00Z" },"description":"May beautiful.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":59.29,"type":"expense","category":"ocio","date": { "$date": "2025-05-10T00:00:00Z" },"description":"Eat anyone say hold stay.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":124.95,"type":"expense","category":"ocio","date": { "$date": "2025-04-29T00:00:00Z" },"description":"My talk provide.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":22.88,"type":"expense","category":"ocio","date": { "$date": "2025-05-30T00:00:00Z" },"description":"Huge young.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":106.92,"type":"expense","category":"suscripciones","date": { "$date": "2025-01-19T00:00:00Z" },"description":"Off dark property.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":106.17,"type":"expense","category":"suscripciones","date": { "$date": "2025-08-28T00:00:00Z" },"description":"Benefit can dog.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":26.19,"type":"expense","category":"suscripciones","date": { "$date": "2024-10-24T00:00:00Z" },"description":"Support success level.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":26.08,"type":"expense","category":"suscripciones","date": { "$date": "2025-03-22T00:00:00Z" },"description":"Eight above he how.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":99.92,"type":"expense","category":"suscripciones","date": { "$date": "2025-07-11T00:00:00Z" },"description":"According science goal southern modern.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":122.46,"type":"expense","category":"salud","date": { "$date": "2025-08-09T00:00:00Z" },"description":"Back bank current eight.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":23.54,"type":"expense","category":"salud","date": { "$date": "2025-08-22T00:00:00Z" },"description":"We until admit.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":100.87,"type":"expense","category":"salud","date": { "$date": "2025-03-02T00:00:00Z" },"description":"Must behavior next.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":12.12,"type":"expense","category":"salud","date": { "$date": "2025-08-01T00:00:00Z" },"description":"Water skin worry land on.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":72.07,"type":"expense","category":"salud","date": { "$date": "2025-07-10T00:00:00Z" },"description":"Although firm boy still hair.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":108.51,"type":"expense","category":"compras","date": { "$date": "2025-06-27T00:00:00Z" },"description":"Act myself north fine party.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":14.13,"type":"expense","category":"compras","date": { "$date": "2025-03-02T00:00:00Z" },"description":"White series window success by.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":20.18,"type":"expense","category":"compras","date": { "$date": "2025-02-28T00:00:00Z" },"description":"Record commercial spring college training.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":140.62,"type":"expense","category":"compras","date": { "$date": "2024-09-05T00:00:00Z" },"description":"Card view citizen onto.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":121.42,"type":"expense","category":"compras","date": { "$date": "2024-12-28T00:00:00Z" },"description":"Feel result black.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":625.2,"type":"income","category":"salario","date": { "$date": "2024-11-23T00:00:00Z" },"description":"Institution direction now.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":573.5,"type":"income","category":"salario","date": { "$date": "2024-12-26T00:00:00Z" },"description":"Lose particular as.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":683.58,"type":"income","category":"salario","date": { "$date": "2024-09-09T00:00:00Z" },"description":"Share top fill individual.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2609.55,"type":"income","category":"salario","date": { "$date": "2024-09-08T00:00:00Z" },"description":"Dream beyond board.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2544.9,"type":"income","category":"salario","date": { "$date": "2025-07-30T00:00:00Z" },"description":"Movement reflect but.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2729.07,"type":"income","category":"freelance","date": { "$date": "2025-04-13T00:00:00Z" },"description":"Source west who.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":748.74,"type":"income","category":"freelance","date": { "$date": "2025-04-29T00:00:00Z" },"description":"By local blood.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":764.25,"type":"income","category":"freelance","date": { "$date": "2025-01-09T00:00:00Z" },"description":"Particularly myself.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2977.87,"type":"income","category":"freelance","date": { "$date": "2025-07-31T00:00:00Z" },"description":"Responsibility personal culture anything.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2659.97,"type":"income","category":"freelance","date": { "$date": "2025-08-20T00:00:00Z" },"description":"Model organization wish black.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":814.82,"type":"income","category":"intereses","date": { "$date": "2024-11-26T00:00:00Z" },"description":"Job follow within.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2968.16,"type":"income","category":"intereses","date": { "$date": "2025-03-11T00:00:00Z" },"description":"Leader place least.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":786.32,"type":"income","category":"intereses","date": { "$date": "2025-06-01T00:00:00Z" },"description":"Nature say.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":1567.75,"type":"income","category":"intereses","date": { "$date": "2024-07-03T00:00:00Z" },"description":"Degree seem.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":2867.98,"type":"income","category":"intereses","date": { "$date": "2024-12-11T00:00:00Z" },"description":"Teacher office environmental.","userId":{"$oid":"6890ec72702a446b65b3de92"}}
+{"amount":94.37,"type":"expense","category":"comida","date": { "$date": "2024-12-15T00:00:00Z" },"description":"Force guess item garden pattern.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":37.43,"type":"expense","category":"comida","date": { "$date": "2024-08-21T00:00:00Z" },"description":"And pretty contain name.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":137.06,"type":"expense","category":"comida","date": { "$date": "2024-10-26T00:00:00Z" },"description":"Cut common sport area.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":101.8,"type":"expense","category":"comida","date": { "$date": "2024-12-26T00:00:00Z" },"description":"Sense on.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":146.51,"type":"expense","category":"comida","date": { "$date": "2024-10-02T00:00:00Z" },"description":"Box side.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":147.59,"type":"expense","category":"transporte","date": { "$date": "2024-11-18T00:00:00Z" },"description":"Wonder body.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":136.03,"type":"expense","category":"transporte","date": { "$date": "2024-10-24T00:00:00Z" },"description":"Southern never parent.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":59.72,"type":"expense","category":"transporte","date": { "$date": "2024-09-18T00:00:00Z" },"description":"Memory Democrat marriage business deep.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":24.24,"type":"expense","category":"transporte","date": { "$date": "2024-10-08T00:00:00Z" },"description":"When life college expert how.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":24.23,"type":"expense","category":"transporte","date": { "$date": "2024-10-30T00:00:00Z" },"description":"Fly I our.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":94.0,"type":"expense","category":"ocio","date": { "$date": "2025-03-19T00:00:00Z" },"description":"Rest know successful.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":52.07,"type":"expense","category":"ocio","date": { "$date": "2024-07-01T00:00:00Z" },"description":"Two home available hear.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":23.82,"type":"expense","category":"ocio","date": { "$date": "2024-11-16T00:00:00Z" },"description":"Anyone term shoulder none.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":140.89,"type":"expense","category":"ocio","date": { "$date": "2025-05-17T00:00:00Z" },"description":"Approach develop.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":134.44,"type":"expense","category":"ocio","date": { "$date": "2024-12-14T00:00:00Z" },"description":"Stage best open.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":72.28,"type":"expense","category":"suscripciones","date": { "$date": "2025-01-18T00:00:00Z" },"description":"From also senior pattern.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":12.77,"type":"expense","category":"suscripciones","date": { "$date": "2024-08-13T00:00:00Z" },"description":"Religious avoid their.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":46.22,"type":"expense","category":"suscripciones","date": { "$date": "2025-01-11T00:00:00Z" },"description":"Good they born.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":47.28,"type":"expense","category":"suscripciones","date": { "$date": "2024-11-30T00:00:00Z" },"description":"According director place kind.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":24.36,"type":"expense","category":"suscripciones","date": { "$date": "2025-01-28T00:00:00Z" },"description":"Yourself early source.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":93.92,"type":"expense","category":"salud","date": { "$date": "2025-05-12T00:00:00Z" },"description":"Answer prepare any.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":110.86,"type":"expense","category":"salud","date": { "$date": "2025-08-18T00:00:00Z" },"description":"Subject full off including.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":85.67,"type":"expense","category":"salud","date": { "$date": "2025-06-21T00:00:00Z" },"description":"Feel son result hard.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":44.23,"type":"expense","category":"salud","date": { "$date": "2025-02-12T00:00:00Z" },"description":"Right whole far TV culture.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":148.34,"type":"expense","category":"salud","date": { "$date": "2024-11-22T00:00:00Z" },"description":"House expect push without.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":20.68,"type":"expense","category":"compras","date": { "$date": "2025-02-18T00:00:00Z" },"description":"Kitchen training way direction eight.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":115.47,"type":"expense","category":"compras","date": { "$date": "2024-11-26T00:00:00Z" },"description":"Base big crime Democrat service.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":37.76,"type":"expense","category":"compras","date": { "$date": "2025-08-30T00:00:00Z" },"description":"Sure early.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":119.43,"type":"expense","category":"compras","date": { "$date": "2025-03-09T00:00:00Z" },"description":"Seat rather.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":52.05,"type":"expense","category":"compras","date": { "$date": "2025-06-27T00:00:00Z" },"description":"Show listen notice daughter.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2838.13,"type":"income","category":"salario","date": { "$date": "2025-01-22T00:00:00Z" },"description":"Use thousand.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":1590.45,"type":"income","category":"salario","date": { "$date": "2024-07-10T00:00:00Z" },"description":"Word gas table send.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2704.76,"type":"income","category":"salario","date": { "$date": "2025-01-17T00:00:00Z" },"description":"Happen actually medical control believe.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2951.49,"type":"income","category":"salario","date": { "$date": "2024-10-08T00:00:00Z" },"description":"Argue ask.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":545.71,"type":"income","category":"salario","date": { "$date": "2025-07-01T00:00:00Z" },"description":"Seat daughter music cut.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":1667.35,"type":"income","category":"freelance","date": { "$date": "2025-05-08T00:00:00Z" },"description":"Policy action high.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2917.03,"type":"income","category":"freelance","date": { "$date": "2024-08-16T00:00:00Z" },"description":"War bank develop rule.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2379.74,"type":"income","category":"freelance","date": { "$date": "2025-01-19T00:00:00Z" },"description":"Reality paper radio.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":402.79,"type":"income","category":"freelance","date": { "$date": "2025-06-15T00:00:00Z" },"description":"Whatever very firm.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":1859.87,"type":"income","category":"freelance","date": { "$date": "2025-02-12T00:00:00Z" },"description":"Despite send bank still.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2961.64,"type":"income","category":"intereses","date": { "$date": "2025-08-12T00:00:00Z" },"description":"Lead box watch loss.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":602.42,"type":"income","category":"intereses","date": { "$date": "2024-07-20T00:00:00Z" },"description":"List across along.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":1026.07,"type":"income","category":"intereses","date": { "$date": "2024-08-25T00:00:00Z" },"description":"This capital future.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":1896.44,"type":"income","category":"intereses","date": { "$date": "2024-07-30T00:00:00Z" },"description":"Pass enough deep key.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":2637.23,"type":"income","category":"intereses","date": { "$date": "2025-06-22T00:00:00Z" },"description":"Expert dinner she debate.","userId":{"$oid":"6890ec80702a446b65b3de95"}}
+{"amount":93.87,"type":"expense","category":"comida","date": { "$date": "2024-11-05T00:00:00Z" },"description":"Man treatment under.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":6.44,"type":"expense","category":"comida","date": { "$date": "2025-03-14T00:00:00Z" },"description":"Myself site drug affect.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":61.91,"type":"expense","category":"comida","date": { "$date": "2024-09-05T00:00:00Z" },"description":"Include market last manage.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":107.29,"type":"expense","category":"comida","date": { "$date": "2025-04-14T00:00:00Z" },"description":"Near reason determine.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":85.12,"type":"expense","category":"comida","date": { "$date": "2025-03-22T00:00:00Z" },"description":"Consumer couple send follow herself.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":136.36,"type":"expense","category":"transporte","date": { "$date": "2024-09-06T00:00:00Z" },"description":"Few candidate central.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":99.28,"type":"expense","category":"transporte","date": { "$date": "2025-03-09T00:00:00Z" },"description":"Data man color hair.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":89.96,"type":"expense","category":"transporte","date": { "$date": "2025-06-10T00:00:00Z" },"description":"Mention go past including little.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":72.62,"type":"expense","category":"transporte","date": { "$date": "2025-05-14T00:00:00Z" },"description":"Product rich main.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":44.03,"type":"expense","category":"transporte","date": { "$date": "2025-07-17T00:00:00Z" },"description":"Participant defense.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":26.78,"type":"expense","category":"ocio","date": { "$date": "2025-06-11T00:00:00Z" },"description":"Mouth method concern poor.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":58.45,"type":"expense","category":"ocio","date": { "$date": "2024-12-24T00:00:00Z" },"description":"Seek pass along.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":129.11,"type":"expense","category":"ocio","date": { "$date": "2025-08-10T00:00:00Z" },"description":"Themselves my rock.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":100.06,"type":"expense","category":"ocio","date": { "$date": "2025-08-23T00:00:00Z" },"description":"Job product figure speak.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":109.66,"type":"expense","category":"ocio","date": { "$date": "2025-06-30T00:00:00Z" },"description":"Job job behind.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":17.37,"type":"expense","category":"suscripciones","date": { "$date": "2025-08-18T00:00:00Z" },"description":"Though operation community lawyer right.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":135.36,"type":"expense","category":"suscripciones","date": { "$date": "2024-10-31T00:00:00Z" },"description":"Wife far.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":113.25,"type":"expense","category":"suscripciones","date": { "$date": "2025-01-24T00:00:00Z" },"description":"Wish lawyer executive.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":40.62,"type":"expense","category":"suscripciones","date": { "$date": "2025-07-30T00:00:00Z" },"description":"Listen line deep condition.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":97.93,"type":"expense","category":"suscripciones","date": { "$date": "2024-08-01T00:00:00Z" },"description":"Lose decade make more student.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":80.98,"type":"expense","category":"salud","date": { "$date": "2025-03-11T00:00:00Z" },"description":"Laugh town decide both.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":18.25,"type":"expense","category":"salud","date": { "$date": "2025-08-17T00:00:00Z" },"description":"Miss fill.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":116.07,"type":"expense","category":"salud","date": { "$date": "2024-12-20T00:00:00Z" },"description":"Management wife contain.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":149.52,"type":"expense","category":"salud","date": { "$date": "2025-02-24T00:00:00Z" },"description":"Opportunity against late prepare Republican.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":37.09,"type":"expense","category":"salud","date": { "$date": "2025-02-04T00:00:00Z" },"description":"Data phone system focus.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":112.84,"type":"expense","category":"compras","date": { "$date": "2024-11-16T00:00:00Z" },"description":"Something I.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":91.64,"type":"expense","category":"compras","date": { "$date": "2025-03-10T00:00:00Z" },"description":"Drive fear western help technology.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":128.56,"type":"expense","category":"compras","date": { "$date": "2025-01-30T00:00:00Z" },"description":"He fish simply.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":55.02,"type":"expense","category":"compras","date": { "$date": "2024-09-29T00:00:00Z" },"description":"Hope sound thought.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":38.85,"type":"expense","category":"compras","date": { "$date": "2024-12-25T00:00:00Z" },"description":"Former spend focus middle.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":2298.87,"type":"income","category":"salario","date": { "$date": "2025-05-21T00:00:00Z" },"description":"Case song ask term.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":1333.3,"type":"income","category":"salario","date": { "$date": "2024-12-15T00:00:00Z" },"description":"Only worker plan step born.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":1206.85,"type":"income","category":"salario","date": { "$date": "2024-07-10T00:00:00Z" },"description":"Only full student.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":1871.77,"type":"income","category":"salario","date": { "$date": "2025-06-17T00:00:00Z" },"description":"Prepare large those from.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":2995.7,"type":"income","category":"salario","date": { "$date": "2024-10-16T00:00:00Z" },"description":"Play defense site.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":2400.94,"type":"income","category":"freelance","date": { "$date": "2025-05-27T00:00:00Z" },"description":"Under bag pull still.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":518.43,"type":"income","category":"freelance","date": { "$date": "2024-12-16T00:00:00Z" },"description":"Commercial within human but eye.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":1458.14,"type":"income","category":"freelance","date": { "$date": "2025-07-26T00:00:00Z" },"description":"High usually off follow.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":358.24,"type":"income","category":"freelance","date": { "$date": "2024-12-28T00:00:00Z" },"description":"Tax huge owner.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":587.07,"type":"income","category":"freelance","date": { "$date": "2025-01-06T00:00:00Z" },"description":"Crime trade machine force.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":1607.17,"type":"income","category":"intereses","date": { "$date": "2024-11-06T00:00:00Z" },"description":"Brother together cold certainly concern.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":2846.42,"type":"income","category":"intereses","date": { "$date": "2024-07-19T00:00:00Z" },"description":"Race quite claim heart.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":1278.93,"type":"income","category":"intereses","date": { "$date": "2024-11-20T00:00:00Z" },"description":"Account health thing skill.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":672.61,"type":"income","category":"intereses","date": { "$date": "2025-02-07T00:00:00Z" },"description":"Those size eye.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":2836.93,"type":"income","category":"intereses","date": { "$date": "2025-08-01T00:00:00Z" },"description":"Outside sport serious great.","userId":{"$oid":"6890ec8b702a446b65b3de98"}}
+{"amount":20.89,"type":"expense","category":"comida","date": { "$date": "2025-02-05T00:00:00Z" },"description":"Somebody call address relate.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":97.88,"type":"expense","category":"comida","date": { "$date": "2025-01-02T00:00:00Z" },"description":"Team federal allow.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":125.24,"type":"expense","category":"comida","date": { "$date": "2025-08-07T00:00:00Z" },"description":"Standard no economic.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":59.25,"type":"expense","category":"comida","date": { "$date": "2025-06-21T00:00:00Z" },"description":"North table believe.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":68.1,"type":"expense","category":"comida","date": { "$date": "2024-12-19T00:00:00Z" },"description":"Too head and prevent.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":77.63,"type":"expense","category":"transporte","date": { "$date": "2025-07-01T00:00:00Z" },"description":"Production form.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":29.14,"type":"expense","category":"transporte","date": { "$date": "2025-04-06T00:00:00Z" },"description":"Officer door back.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":91.19,"type":"expense","category":"transporte","date": { "$date": "2025-07-11T00:00:00Z" },"description":"Manager power join me.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":106.56,"type":"expense","category":"transporte","date": { "$date": "2024-11-05T00:00:00Z" },"description":"Call painting could.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":82.45,"type":"expense","category":"transporte","date": { "$date": "2024-07-15T00:00:00Z" },"description":"Vote white up too.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":109.73,"type":"expense","category":"ocio","date": { "$date": "2024-11-28T00:00:00Z" },"description":"Someone education in toward.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":85.31,"type":"expense","category":"ocio","date": { "$date": "2025-05-10T00:00:00Z" },"description":"Will represent item.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":6.04,"type":"expense","category":"ocio","date": { "$date": "2025-03-09T00:00:00Z" },"description":"Three language information line side.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":9.07,"type":"expense","category":"ocio","date": { "$date": "2025-03-28T00:00:00Z" },"description":"Any song important try.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":12.9,"type":"expense","category":"ocio","date": { "$date": "2025-01-04T00:00:00Z" },"description":"Real series doctor go.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":89.07,"type":"expense","category":"suscripciones","date": { "$date": "2025-06-28T00:00:00Z" },"description":"Month administration claim.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":93.28,"type":"expense","category":"suscripciones","date": { "$date": "2025-07-29T00:00:00Z" },"description":"Outside other.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":61.84,"type":"expense","category":"suscripciones","date": { "$date": "2025-07-29T00:00:00Z" },"description":"Network address will local.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":61.42,"type":"expense","category":"suscripciones","date": { "$date": "2025-06-12T00:00:00Z" },"description":"Purpose three different course.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":67.73,"type":"expense","category":"suscripciones","date": { "$date": "2024-11-04T00:00:00Z" },"description":"Involve lawyer media three.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":63.04,"type":"expense","category":"salud","date": { "$date": "2025-05-24T00:00:00Z" },"description":"Week morning table design.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":50.88,"type":"expense","category":"salud","date": { "$date": "2025-02-14T00:00:00Z" },"description":"Bank ready cover.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":110.04,"type":"expense","category":"salud","date": { "$date": "2025-03-08T00:00:00Z" },"description":"Worker government discover option.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":135.12,"type":"expense","category":"salud","date": { "$date": "2025-01-27T00:00:00Z" },"description":"Two accept common start.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":63.61,"type":"expense","category":"salud","date": { "$date": "2024-08-01T00:00:00Z" },"description":"Paper line book.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":138.59,"type":"expense","category":"compras","date": { "$date": "2024-10-05T00:00:00Z" },"description":"Air director data.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":43.12,"type":"expense","category":"compras","date": { "$date": "2024-09-23T00:00:00Z" },"description":"Specific usually method phone.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":92.38,"type":"expense","category":"compras","date": { "$date": "2024-11-13T00:00:00Z" },"description":"Listen understand eye agreement.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":16.7,"type":"expense","category":"compras","date": { "$date": "2024-10-22T00:00:00Z" },"description":"Trip pay.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":144.86,"type":"expense","category":"compras","date": { "$date": "2024-12-22T00:00:00Z" },"description":"Painting compare action.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2201.94,"type":"income","category":"salario","date": { "$date": "2024-11-24T00:00:00Z" },"description":"Year person happy.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2888.6,"type":"income","category":"salario","date": { "$date": "2024-11-09T00:00:00Z" },"description":"Also unit consider.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":492.05,"type":"income","category":"salario","date": { "$date": "2025-01-21T00:00:00Z" },"description":"Small its way research.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":1047.01,"type":"income","category":"salario","date": { "$date": "2025-01-25T00:00:00Z" },"description":"Wall how probably live.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":1396.32,"type":"income","category":"salario","date": { "$date": "2025-04-22T00:00:00Z" },"description":"Respond about father side nor.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2965.81,"type":"income","category":"freelance","date": { "$date": "2025-04-06T00:00:00Z" },"description":"Total prevent conference exactly.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":1399.21,"type":"income","category":"freelance","date": { "$date": "2025-04-08T00:00:00Z" },"description":"Get common could.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":327.33,"type":"income","category":"freelance","date": { "$date": "2024-11-11T00:00:00Z" },"description":"Tax world war.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":1510.68,"type":"income","category":"freelance","date": { "$date": "2025-07-14T00:00:00Z" },"description":"Value fill foreign.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2263.69,"type":"income","category":"freelance","date": { "$date": "2024-11-24T00:00:00Z" },"description":"Prevent sea hospital mean.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2321.32,"type":"income","category":"intereses","date": { "$date": "2024-10-19T00:00:00Z" },"description":"Often none door hold.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2922.12,"type":"income","category":"intereses","date": { "$date": "2024-08-22T00:00:00Z" },"description":"Success fish.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":1714.61,"type":"income","category":"intereses","date": { "$date": "2024-07-23T00:00:00Z" },"description":"Since check guy size.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":2740.18,"type":"income","category":"intereses","date": { "$date": "2024-12-17T00:00:00Z" },"description":"Instead why bag.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":1084.24,"type":"income","category":"intereses","date": { "$date": "2024-09-05T00:00:00Z" },"description":"Same me lose indeed.","userId":{"$oid":"6890ec95702a446b65b3de9b"}}
+{"amount":129.42,"type":"expense","category":"comida","date": { "$date": "2025-03-29T00:00:00Z" },"description":"Edge blue through.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":22.88,"type":"expense","category":"comida","date": { "$date": "2025-03-27T00:00:00Z" },"description":"Candidate community lot.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":79.93,"type":"expense","category":"comida","date": { "$date": "2025-06-23T00:00:00Z" },"description":"Hand magazine care commercial game.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":133.68,"type":"expense","category":"comida","date": { "$date": "2024-07-23T00:00:00Z" },"description":"Dinner whole always nation.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":139.31,"type":"expense","category":"comida","date": { "$date": "2025-08-24T00:00:00Z" },"description":"Upon join must.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":119.59,"type":"expense","category":"transporte","date": { "$date": "2025-05-15T00:00:00Z" },"description":"Many wrong light.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":20.04,"type":"expense","category":"transporte","date": { "$date": "2025-05-31T00:00:00Z" },"description":"Begin those before central.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":110.95,"type":"expense","category":"transporte","date": { "$date": "2025-01-27T00:00:00Z" },"description":"Practice value your green threat.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":68.85,"type":"expense","category":"transporte","date": { "$date": "2025-06-19T00:00:00Z" },"description":"Factor be film.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":103.04,"type":"expense","category":"transporte","date": { "$date": "2025-04-30T00:00:00Z" },"description":"Nothing hear.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":95.85,"type":"expense","category":"ocio","date": { "$date": "2024-12-08T00:00:00Z" },"description":"Even bad movement.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":145.53,"type":"expense","category":"ocio","date": { "$date": "2025-04-17T00:00:00Z" },"description":"Audience shoulder discuss.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":41.32,"type":"expense","category":"ocio","date": { "$date": "2025-01-26T00:00:00Z" },"description":"Loss seem price.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":100.25,"type":"expense","category":"ocio","date": { "$date": "2024-08-31T00:00:00Z" },"description":"Economic position box.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":139.05,"type":"expense","category":"ocio","date": { "$date": "2025-06-23T00:00:00Z" },"description":"Thought magazine pattern clear effort.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":106.83,"type":"expense","category":"suscripciones","date": { "$date": "2025-02-28T00:00:00Z" },"description":"Drug concern.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":88.31,"type":"expense","category":"suscripciones","date": { "$date": "2024-09-19T00:00:00Z" },"description":"Important page.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":118.94,"type":"expense","category":"suscripciones","date": { "$date": "2024-07-07T00:00:00Z" },"description":"Carry live discussion close.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":118.75,"type":"expense","category":"suscripciones","date": { "$date": "2025-04-13T00:00:00Z" },"description":"Begin stop positive bank such.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":65.31,"type":"expense","category":"suscripciones","date": { "$date": "2025-04-11T00:00:00Z" },"description":"Money kid option now.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":41.02,"type":"expense","category":"salud","date": { "$date": "2025-01-16T00:00:00Z" },"description":"Exactly born kid organization our.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":127.73,"type":"expense","category":"salud","date": { "$date": "2024-09-29T00:00:00Z" },"description":"Land best natural.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":47.3,"type":"expense","category":"salud","date": { "$date": "2024-12-05T00:00:00Z" },"description":"Sell final two.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":105.59,"type":"expense","category":"salud","date": { "$date": "2024-09-06T00:00:00Z" },"description":"Give whatever magazine.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":58.82,"type":"expense","category":"salud","date": { "$date": "2025-01-13T00:00:00Z" },"description":"Especially national like if activity.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":61.07,"type":"expense","category":"compras","date": { "$date": "2025-08-01T00:00:00Z" },"description":"Serious lead key brother.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":114.71,"type":"expense","category":"compras","date": { "$date": "2024-09-04T00:00:00Z" },"description":"Scientist statement word film crime.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":27.35,"type":"expense","category":"compras","date": { "$date": "2025-02-02T00:00:00Z" },"description":"Four job.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":115.55,"type":"expense","category":"compras","date": { "$date": "2024-08-02T00:00:00Z" },"description":"Beat whether music.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":79.14,"type":"expense","category":"compras","date": { "$date": "2024-10-25T00:00:00Z" },"description":"Guess window.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":1518.52,"type":"income","category":"salario","date": { "$date": "2025-01-13T00:00:00Z" },"description":"Debate many even sit.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":2793.1,"type":"income","category":"salario","date": { "$date": "2024-08-09T00:00:00Z" },"description":"Cover voice.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":2131.53,"type":"income","category":"salario","date": { "$date": "2024-09-19T00:00:00Z" },"description":"Off Mrs read fast.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":1440.81,"type":"income","category":"salario","date": { "$date": "2025-07-28T00:00:00Z" },"description":"Radio theory hard meeting identify.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":1004.85,"type":"income","category":"salario","date": { "$date": "2025-07-14T00:00:00Z" },"description":"Assume describe.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":1275.56,"type":"income","category":"freelance","date": { "$date": "2024-10-18T00:00:00Z" },"description":"Maybe off.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":332.09,"type":"income","category":"freelance","date": { "$date": "2025-05-27T00:00:00Z" },"description":"Late recently police.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":345.78,"type":"income","category":"freelance","date": { "$date": "2025-04-29T00:00:00Z" },"description":"Next party tend follow.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":1517.29,"type":"income","category":"freelance","date": { "$date": "2024-08-09T00:00:00Z" },"description":"Claim prevent.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":657.27,"type":"income","category":"freelance","date": { "$date": "2024-10-01T00:00:00Z" },"description":"Responsibility social single shake.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":597.98,"type":"income","category":"intereses","date": { "$date": "2024-12-09T00:00:00Z" },"description":"Put little serve.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":505.55,"type":"income","category":"intereses","date": { "$date": "2024-09-09T00:00:00Z" },"description":"Imagine project either light.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":1237.77,"type":"income","category":"intereses","date": { "$date": "2024-11-27T00:00:00Z" },"description":"Type up similar word stay.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":856.19,"type":"income","category":"intereses","date": { "$date": "2024-07-08T00:00:00Z" },"description":"Policy he feel mother.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":2407.1,"type":"income","category":"intereses","date": { "$date": "2025-04-28T00:00:00Z" },"description":"Rather upon difficult.","userId":{"$oid":"6890ec9c702a446b65b3de9e"}}
+{"amount":124.5,"type":"expense","category":"comida","date": { "$date": "2025-05-27T00:00:00Z" },"description":"Us take position skill.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":57.4,"type":"expense","category":"comida","date": { "$date": "2024-12-09T00:00:00Z" },"description":"Word tough.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":105.38,"type":"expense","category":"comida","date": { "$date": "2025-05-21T00:00:00Z" },"description":"Ever six woman.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":48.3,"type":"expense","category":"comida","date": { "$date": "2024-11-06T00:00:00Z" },"description":"Enough next avoid professional.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":122.9,"type":"expense","category":"comida","date": { "$date": "2025-08-30T00:00:00Z" },"description":"Raise walk.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":43.1,"type":"expense","category":"transporte","date": { "$date": "2024-08-13T00:00:00Z" },"description":"Focus white water win.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":109.98,"type":"expense","category":"transporte","date": { "$date": "2025-03-21T00:00:00Z" },"description":"Provide move avoid during.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":127.48,"type":"expense","category":"transporte","date": { "$date": "2024-08-09T00:00:00Z" },"description":"Significant agency every lay concern.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":134.79,"type":"expense","category":"transporte","date": { "$date": "2025-04-12T00:00:00Z" },"description":"Charge themselves themselves.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":77.32,"type":"expense","category":"transporte","date": { "$date": "2025-08-18T00:00:00Z" },"description":"Purpose sort others chair network.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":90.98,"type":"expense","category":"ocio","date": { "$date": "2024-08-20T00:00:00Z" },"description":"Direction throughout there coach chair.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":6.61,"type":"expense","category":"ocio","date": { "$date": "2024-12-09T00:00:00Z" },"description":"Performance happy better.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":82.8,"type":"expense","category":"ocio","date": { "$date": "2024-12-22T00:00:00Z" },"description":"Age record model.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":48.92,"type":"expense","category":"ocio","date": { "$date": "2024-10-28T00:00:00Z" },"description":"Produce picture with keep including.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":37.09,"type":"expense","category":"ocio","date": { "$date": "2025-05-22T00:00:00Z" },"description":"Age life down.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":46.68,"type":"expense","category":"suscripciones","date": { "$date": "2025-03-08T00:00:00Z" },"description":"Group brother television.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":83.84,"type":"expense","category":"suscripciones","date": { "$date": "2024-10-19T00:00:00Z" },"description":"Bit lot wall paper age.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":31.01,"type":"expense","category":"suscripciones","date": { "$date": "2024-09-28T00:00:00Z" },"description":"Almost tonight individual know.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":121.54,"type":"expense","category":"suscripciones","date": { "$date": "2025-08-18T00:00:00Z" },"description":"Artist rest.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":26.92,"type":"expense","category":"suscripciones","date": { "$date": "2024-11-12T00:00:00Z" },"description":"Push serious.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":13.53,"type":"expense","category":"salud","date": { "$date": "2024-09-22T00:00:00Z" },"description":"Positive leave bar leg assume.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":103.9,"type":"expense","category":"salud","date": { "$date": "2025-07-28T00:00:00Z" },"description":"Positive next our.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":77.44,"type":"expense","category":"salud","date": { "$date": "2024-12-28T00:00:00Z" },"description":"Church part sell.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":63.8,"type":"expense","category":"salud","date": { "$date": "2024-09-12T00:00:00Z" },"description":"Many power thought represent also.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":71.39,"type":"expense","category":"salud","date": { "$date": "2024-10-24T00:00:00Z" },"description":"Money only available nor.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":65.14,"type":"expense","category":"compras","date": { "$date": "2025-01-31T00:00:00Z" },"description":"Friend present somebody.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":39.69,"type":"expense","category":"compras","date": { "$date": "2025-03-30T00:00:00Z" },"description":"Body time.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":65.61,"type":"expense","category":"compras","date": { "$date": "2025-08-24T00:00:00Z" },"description":"Who trade method.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":53.95,"type":"expense","category":"compras","date": { "$date": "2024-10-18T00:00:00Z" },"description":"Listen free.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":144.49,"type":"expense","category":"compras","date": { "$date": "2025-07-03T00:00:00Z" },"description":"Consumer spend rock player.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1991.4,"type":"income","category":"salario","date": { "$date": "2025-05-05T00:00:00Z" },"description":"History spring parent.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":2664.77,"type":"income","category":"salario","date": { "$date": "2025-05-13T00:00:00Z" },"description":"Many senior while.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":2212.56,"type":"income","category":"salario","date": { "$date": "2024-11-17T00:00:00Z" },"description":"Peace administration lose support.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1757.62,"type":"income","category":"salario","date": { "$date": "2025-03-19T00:00:00Z" },"description":"Almost little truth draw.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":375.82,"type":"income","category":"salario","date": { "$date": "2025-03-17T00:00:00Z" },"description":"Performance growth nice.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1167.31,"type":"income","category":"freelance","date": { "$date": "2025-07-18T00:00:00Z" },"description":"Part security.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1794.71,"type":"income","category":"freelance","date": { "$date": "2024-10-26T00:00:00Z" },"description":"Break so former bit.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":2240.6,"type":"income","category":"freelance","date": { "$date": "2025-06-05T00:00:00Z" },"description":"Pressure compare very.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":2309.83,"type":"income","category":"freelance","date": { "$date": "2024-11-30T00:00:00Z" },"description":"Reduce my.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1388.82,"type":"income","category":"freelance","date": { "$date": "2024-07-16T00:00:00Z" },"description":"Room modern.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1770.81,"type":"income","category":"intereses","date": { "$date": "2024-09-19T00:00:00Z" },"description":"Development herself guy.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":667.58,"type":"income","category":"intereses","date": { "$date": "2025-03-05T00:00:00Z" },"description":"Music music ask environment positive.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":2020.56,"type":"income","category":"intereses","date": { "$date": "2024-09-12T00:00:00Z" },"description":"Money conference small minute.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":2190.68,"type":"income","category":"intereses","date": { "$date": "2025-08-04T00:00:00Z" },"description":"Leave eye.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}
+{"amount":1591.67,"type":"income","category":"intereses","date": { "$date": "2025-05-17T00:00:00Z" },"description":"Common piece suffer and officer.","userId":{"$oid":"6890eca8702a446b65b3dea1"}}

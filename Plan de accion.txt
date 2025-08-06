@@ -1,0 +1,54 @@
+✅ Plan de acción propuesto (Frontend)
+Voy a sugerir un plan secuencial para abordar lo pendiente:
+
+Fase 1: Layout base y navegación
+Estructura general con Sidebar, Header y MainLayout
+
+Añadir navegación principal
+
+Componente PrivateRoute para proteger rutas
+
+Responsive básico (desktop/mobile)
+
+Fase 2: Componentes reutilizables UI
+Button, Input, Select, Modal, etc.
+
+Card financiero y CategoryBadge
+
+Fase 3: Dashboard
+Crear vista Dashboard
+
+Integrar SummaryChart y CategoryPieChart
+
+Mostrar Cards con ingresos, gastos y balance
+
+Añadir filtros visuales por fecha y tipo
+
+Fase 4: Transacciones
+Vista de transacciones
+
+Lista paginada (TransactionList)
+
+Filtros y CRUD (modal)
+
+Fase 5: Categorías
+Vista de categorías (listado + creación/edición)
+
+Mostrar CategoryBadge y color
+
+Fase 6: Ajustes
+Vista de Settings
+
+Opciones generales (moneda, exportación, etc.)
+
+Fase 7: Exportación y mejora UX
+Botones de exportación PDF/CSV
+
+Integración con jsPDF y papaparse
+
+Toasts, loading spinners, mejora de UX
+
+Fase 8: Tests
+Tests de componentes y vistas
+
+Tests de lógica con Jest + React Testing Library

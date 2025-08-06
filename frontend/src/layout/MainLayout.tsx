@@ -1,27 +1,21 @@
-import type { ReactNode } from "react";
-import Sidebar from "./Sidebar";
+// src/layout/MainLayout.tsx
+import { type ReactNode } from "react";
 import Header from "./Header";
 
-type MainLayoutProps = {
+type Props = {
   children: ReactNode;
 };
 
-const MainLayout = ({ children }: MainLayoutProps) => {
+export default function MainLayout({ children }: Props) {
   return (
-    <div className="flex h-screen w-screen overflow-hidden bg-background text-neutral-dark font-inter">
-      <Sidebar />
-
-      <div className="flex flex-col flex-1 overflow-hidden">
+    <div className="flex min-h-screen bg-slate-50">
+      <div className="flex flex-col flex-1">
         <Header />
-        <main className="p-6 overflow-y-auto flex-1">
-          {children}
+        <main className="flex justify-center px-6 py-8">
+          <div className="w-full max-w-screen-xl">{children}</div>
         </main>
+
       </div>
     </div>
   );
-
-
-
-};
-
-export default MainLayout;
+}

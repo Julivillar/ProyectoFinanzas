@@ -1,26 +1,43 @@
-import type { FC } from "react";
+// src/layout/Sidebar.tsx
+import logo from "../assets/react.svg";
 
-const Sidebar: FC = () => {
+export default function Sidebar() {
   return (
-    <aside className="w-64 bg-secondary text-white flex flex-col p-6 shadow-lg">
-      <h1 className="text-2xl font-bold mb-8">Finanzas</h1>
-
-      <nav className="flex flex-col gap-4 text-base font-medium">
-        <a href="#" className="hover:text-primary transition">🏠 Dashboard</a>
-        <a href="#" className="hover:text-primary transition">💸 Transacciones</a>
-        <a href="#" className="hover:text-primary transition">📊 Categorías</a>
-        <a href="#" className="hover:text-primary transition">🎯 Metas</a>
-        <a href="#" className="hover:text-primary transition">⚙️ Ajustes</a>
-      </nav>
-
-      <div className="mt-auto pt-6 border-t border-white/20">
-
-        <button className="text-sm text-primary transition">
-          Cerrar sesión
-        </button>
+    <nav
+      role="navigation"
+      className="hidden md:flex flex-col  min-h-screen border-r border-slate-200 bg-slate-50 px-6 py-4 text-[#0d141c]"
+    >
+      <div className="flex items-center gap-3 mb-8">
+        {/* Icono del logo */}
+        <div className="w-5 h-5 text-[#0d141c]">
+          {/* Aquí puedes incrustar directamente el SVG si lo deseas */}
+          <img src={logo} alt="Logo FinTrack" className="w-6 h-6" />
+        </div>
+        <h1 className="text-lg font-bold tracking-tight">FinTrack</h1>
       </div>
-    </aside>
-  );
-};
 
-export default Sidebar;
+      <ul className="flex flex-col gap-4 text-sm font-medium">
+        <li>
+          <a href="#" className="hover:text-orange-500 transition-colors">
+            Dashboard
+          </a>
+        </li>
+        <li>
+          <a href="#" className="hover:text-orange-500 transition-colors">
+            Transactions
+          </a>
+        </li>
+        <li>
+          <a href="#" className="hover:text-orange-500 transition-colors">
+            Budget
+          </a>
+        </li>
+        <li>
+          <a href="#" className="hover:text-orange-500 transition-colors">
+            Reports
+          </a>
+        </li>
+      </ul>
+    </nav>
+  );
+}

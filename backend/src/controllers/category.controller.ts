@@ -1,6 +1,7 @@
 import { Request, Response } from "express";
 import { Category } from "../models/category.model";
 import { AuthRequest } from "../middlewares/auth.middleware";
+import { clean } from "../utils/utils";
 
 export async function createCategory(req: AuthRequest, res: Response) {
   try {
@@ -25,15 +26,18 @@ export async function createCategory(req: AuthRequest, res: Response) {
 } */
 export async function getCategories(req: AuthRequest, res: Response) {
   try {
+    
+    const { type } = req.query;
     const page = parseInt(req.query.page as string) || 1;
     const limit = parseInt(req.query.limit as string) || 10;
     const skip = (page - 1) * limit;
 
-    const filters = { userId: req.userId };
+    const filters: any = { userId: req.userId };
+    if (clean(type)) filters.type = type;
 
     const [categories, total] = await Promise.all([
       Category.find(filters).sort({ createdAt: -1 }).skip(skip).limit(limit),
-      Category.countDocuments(filters)
+      Category.countDocuments(filters),
     ]);
 
     return res.json({
@@ -41,12 +45,13 @@ export async function getCategories(req: AuthRequest, res: Response) {
       page,
       pages: Math.ceil(total / limit),
       total,
-      data: categories
+      data: categories,
     });
   } catch (err) {
     return res.status(500).json({ message: "Error al obtener categorías" });
   }
 }
+
 
 export async function updateCategory(req: AuthRequest, res: Response) {
   try {

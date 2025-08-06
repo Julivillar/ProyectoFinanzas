@@ -33,7 +33,7 @@ Antes de arrancar el proyecto, asegúrate de tener instalado:
 
 ## 📁 Estructura del proyecto
 
-\`\`\`
+```
 proyecto-finanzas/
 ├── backend/           # Servidor Express + TypeScript
 │   ├── src/
@@ -49,7 +49,7 @@ proyecto-finanzas/
 │   ├── tailwind.config.js
 │   ├── index.html
 │   └── ...
-\`\`\`
+```
 
 ---
 
@@ -57,22 +57,22 @@ proyecto-finanzas/
 
 ### 🔧 Backend
 
-\`\`\`bash
+```bash
 cd backend
 pnpm install
-\`\`\`
+```
 
 > Si tuviste que borrar `node_modules`, asegúrate de reinstalar:
-\`\`\`bash
+```bash
 pnpm add -D ts-node-dev typescript @types/node jest ts-jest supertest @types/jest mongodb-memory-server
-\`\`\`
+```
 
 ### 🎨 Frontend
 
-\`\`\`bash
+```bash
 cd ../frontend
 pnpm install
-\`\`\`
+```
 
 ---
 
@@ -82,19 +82,19 @@ pnpm install
 
 Desde la carpeta `backend/`:
 
-\`\`\`bash
+```bash
 pnpm dev
-\`\`\`
+```
 
 (Script definido como: \`"dev": "ts-node-dev src/server.ts"\`)
 
 O en modo normal:
 
-\`\`\`bash
+```bash
 pnpm start
-\`\`\`
+```
 
-(Script: \`"start": "ts-node src/server.ts"\`)
+(Script: `"start": "ts-node src/server.ts"`)
 
 ---
 
@@ -102,12 +102,12 @@ pnpm start
 
 Desde la carpeta `frontend/`:
 
-\`\`\`bash
+```bash
 pnpm dev
-\`\`\`
+```
 
 Esto abrirá:  
-👉 \`http://localhost:5173\`
+👉 `http://localhost:5173`
 
 ---
 
